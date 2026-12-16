@@ -1,0 +1,17 @@
+export const NICKNAMES = [
+  "Metalci Sincap",
+  "Tripkolik Kurbağa",
+  "Arabesk Tavşan",
+  "Cazcı Tilki",
+  "Rockçı Panda",
+  "Rapçi Rakun",
+  "Bluesçu Baykuş",
+  "Diskocu Penguen",
+  "Teknocu Kedi",
+  "Reggae Kaplumbağa",
+  "Indie Kirpi",
+  "Punkçı Koala",
+  "Popçu Flamingo",
+  "Folkçu Geyik",
+  "Klasikçi Yunus",
+] as const;
