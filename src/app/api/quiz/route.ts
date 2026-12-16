@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { unstable_cache } from "next/cache";
 import { pgPool } from "@/lib/postgres";
+import { GENRE_ARTISTS } from "@/lib/genre-artists";
 
 type Track = {
   title: string;
@@ -34,11 +35,16 @@ const load = unstable_cache(
       "R&B": "r&b",
       "Türk Halk Müziği": "turkish folk",
     };
+    // Tür aramalarını Deezer'ın alakasız sonuçlarına bırakmamak için seçili
+    // türe bağlı güvenilir sanatçı havuzu.
+    const genreBasedArtists = genres.flatMap((genre) => GENRE_ARTISTS[genre] || []);
     const uniqueGenres = [
       ...new Set(genres.map((g) => genreNames[g] || g.trim().toLowerCase())),
     ].sort();
     const queries = [
-      ...(uniqueArtists.length ? uniqueArtists : [])
+      ...(uniqueArtists.length || genreBasedArtists.length
+        ? [...uniqueArtists, ...genreBasedArtists]
+        : [])
         .sort()
         .slice(0, 20)
         .map((a) => `${a.replace(/"/g, "")}`),

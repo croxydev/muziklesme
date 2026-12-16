@@ -1,0 +1,17 @@
+export const GENRE_ARTISTS: Record<string, string[]> = {
+  Metal: ["Metallica","Iron Maiden","Megadeth","Slayer","Judas Priest","Black Sabbath","Slipknot","Rammstein","Korn","System Of A Down","Sabaton","Pantera","Tool","Avenged Sevenfold","Mastodon"],
+  Rock: ["Duman","Teoman","Nirvana","Queen","The Beatles","Pink Floyd","Muse","Coldplay","Foo Fighters","Led Zeppelin","Radiohead","Mor ve Ötesi","Manga","Athena","Hayko Cepkin"],
+  Pop: ["Tarkan","Dua Lipa","Taylor Swift","Lady Gaga","Bruno Mars","Adele","Rihanna","Beyoncé","Harry Styles","Madonna","Justin Bieber","Katy Perry","Sezen Aksu","Hadise","Mabel Matiz"],
+  "Rap / Hip-hop": ["Ceza","Ezhel","Kendrick Lamar","Drake","Eminem","Travis Scott","Sagopa Kajmer","Motive","Gazapizm","Ben Fero","Şanışer","J. Cole","Nas","Jay-Z","Future"],
+  Arabesk: ["Müslüm Gürses","İbrahim Tatlıses","Orhan Gencebay","Ferdi Tayfur","Bergen","Hakan Taşıyan","Ebru Gündeş","Cengiz Kurtoğlu","Selami Şahin","Güllü","Emrah","Kibariye","Ceylan","Sibel Can","Hülya Avşar"],
+  Caz: ["Miles Davis","Louis Armstrong","Ella Fitzgerald","Nina Simone","Norah Jones","John Coltrane","Billie Holiday","Duke Ellington","Chet Baker","Herbie Hancock","Thelonious Monk","Sarah Vaughan","Charlie Parker","Stan Getz","Wynton Marsalis"],
+  Blues: ["B.B. King","Eric Clapton","Stevie Ray Vaughan","Muddy Waters","John Lee Hooker","Robert Johnson","Buddy Guy","Etta James","Albert King","Gary Moore","Howlin' Wolf","Ray Charles","Joe Bonamassa","Keb' Mo'","Bonnie Raitt"],
+  Elektronik: ["Daft Punk","The Chemical Brothers","Deadmau5","Avicii","Calvin Harris","Paul van Dyk","Skrillex","Tiesto","David Guetta","Martin Garrix","Armin van Buuren","Disclosure","Justice","Aphex Twin","Moderat"],
+  Indie: ["Arctic Monkeys","Yüzyüzeyken Konuşuruz","The Strokes","The Smiths","The xx","Alt-J","Adamlar","Vampire Weekend","Tame Impala","Florence + The Machine","The Killers","Bon Iver","Mac DeMarco","Foals","Pinhani"],
+  Punk: ["The Offspring","Green Day","Blink-182","Ramones","Sum 41","NOFX","Bad Religion","The Clash","Sex Pistols","Rancid","Pennywise","Rise Against","Dead Kennedys","Fall Out Boy","Mor ve Ötesi"],
+  Reggae: ["Bob Marley","Damian Marley","Peter Tosh","Toots and the Maytals","Chronixx","Sean Paul","Shaggy","Ziggy Marley","Steel Pulse","Burning Spear","Gregory Isaacs","Black Uhuru","Sublime","Koffee","Protoje"],
+  Klasik: ["Ludwig van Beethoven","Wolfgang Amadeus Mozart","Johann Sebastian Bach","Frédéric Chopin","Antonio Vivaldi","Pyotr Ilyich Tchaikovsky","Johannes Brahms","Richard Wagner","Claude Debussy","Franz Schubert","Igor Stravinsky","Sergei Rachmaninoff","Giuseppe Verdi","Gustav Mahler","Niccolò Paganini"],
+  Folk: ["Bob Dylan","Aşık Veysel","Joan Baez","Simon & Garfunkel","Nick Drake","Bon Iver","Neil Young","Joni Mitchell","Mumford & Sons","The Lumineers","Fleet Foxes","Cat Stevens","Leonard Cohen","Cem Karaca","Selda Bağcan"],
+  "R&B": ["The Weeknd","SZA","Usher","Mary J. Blige","Frank Ocean","Alicia Keys","Chris Brown","Brandy","D'Angelo","Lauryn Hill","Miguel","H.E.R.","Tinashe","Summer Walker","Ne-Yo"],
+  "Türk Halk Müziği": ["Neşet Ertaş","Aşık Mahzuni Şerif","Arif Sağ","Muhlis Akarsu","Selda Bağcan","Aşık Daimi","Belkıs Akkale","Musa Eroğlu","Sabahat Akkiraz","Zara","Nurettin Rençber","Kubat","Ender Balkır","Tolga Sağ","Erkan Oğur"],
+};
